@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="6" fill="#570df8"/>
+  <path d="M8 10h10l6 6v12H8V10z" fill="white" opacity="0.9"/>
+  <path d="M18 10v6h6" fill="white" opacity="0.6"/>
+  <text x="16" y="24" text-anchor="middle" fill="white" font-size="6" font-family="sans-serif" font-weight="bold">DC</text>
+</svg>
